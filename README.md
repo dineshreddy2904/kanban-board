@@ -108,3 +108,23 @@ The application follows a clean client-server architecture using Vue 3 (frontend
    PATCH /api/tasks/:id
 4. Backend updates the task’s status in MongoDB.
 5. UI stays in sync with the database.
+
+
+## 🎥 Demo Video
+
+A short demonstration of the Kanban Board showcasing core features:
+
+👉 https://www.loom.com/share/c4b1cec8cebb42f3b09f1b811e6888ea
+
+---
+
+### 🧪 Demo Highlights
+
+- ➕ Create new tasks
+- 🔄 Drag and drop tasks across columns
+- 📝 Open task modal and update details
+- 🏷️ Add labels to the tasks
+- 🔍 Use search to filter tasks instantly
+- 📊 Real-time task count updates
+
+---
